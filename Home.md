@@ -1,3 +1,3 @@
 Welcome to the GitHubWikiPlayground wiki!
 
-テスト
+テスト2
